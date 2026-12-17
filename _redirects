@@ -1,0 +1,5 @@
+# One canonical hostname. Configure HTTPS on the hosting platform as well.
+https://www.rpelectrical.in/* https://rpelectrical.in/:splat 301
+http://www.rpelectrical.in/* https://rpelectrical.in/:splat 301
+http://rpelectrical.in/* https://rpelectrical.in/:splat 301
+/index.html https://rpelectrical.in/ 301

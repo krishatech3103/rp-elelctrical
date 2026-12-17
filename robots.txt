@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rpelectrical.example/sitemap.xml
-
+Sitemap: https://rpelectrical.in/sitemap.xml
