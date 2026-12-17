@@ -1,0 +1,17 @@
+{
+  "name": "RP Electrical — Licensed Electrical Contractors",
+  "short_name": "RP Electrical",
+  "description": "Licensed residential, commercial, and industrial electrical services. Fast fault repair, panel upgrades, rewiring, and safety inspections.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8F6",
+  "theme_color": "#16212B",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
