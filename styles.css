@@ -92,8 +92,7 @@ h3 { font-size: 18px; line-height: 1.35; font-weight: 650; letter-spacing: -.3px
 .section-heading > p { color: var(--muted); font-size: 14px; max-width: 340px; }
 .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .service-card { display: flex; flex-direction: column; padding: 27px; background: var(--pale); border: 1px solid #e7edf6; border-radius: 12px; }
-.service-icon { display: grid; place-items: center; width: 47px; height: 47px; background: white; border: 1px solid #dfe7f3; border-radius: 10px; color: var(--blue); margin-bottom: 20px; }
-.service-icon .icon { width: 25px; height: 25px; }
+.service-thumbnail { width: 112px; height: 84px; object-fit: cover; border: 1px solid #dfe7f3; border-radius: 10px; background: white; margin-bottom: 20px; }
 .service-card h3 { max-width: 24ch; }
 .service-card p { margin-top: 10px; margin-bottom: 23px; font-size: 13px; color: var(--muted); max-width: 39ch; }
 .service-link { display: flex; justify-content: space-between; align-items: center; color: var(--navy); font-size: 12px; font-weight: 650; text-decoration: none; margin-top: auto; min-height: 32px; }
